@@ -1,0 +1,641 @@
+skenario,metode,n,jenis,size,minggu,aktual,prediksi,suspend
+dengan_koreksi,SMA,9,Regular,S,2026-08-31,6.0,2.4444444444444446,False
+dengan_koreksi,SMA,9,Regular,S,2026-09-07,6.0,3.111111111111111,False
+dengan_koreksi,SMA,9,Regular,S,2026-09-14,1.0,3.6666666666666665,False
+dengan_koreksi,SMA,9,Regular,S,2026-09-21,2.0,3.3333333333333335,False
+dengan_koreksi,SMA,9,Regular,S,2026-09-28,6.0,3.4444444444444446,False
+dengan_koreksi,SMA,9,Regular,S,2026-10-05,6.535714285714286,3.7777777777777777,True
+dengan_koreksi,SMA,9,Regular,S,2026-10-12,3.75,4.170634920634921,True
+dengan_koreksi,SMA,9,Regular,S,2026-10-19,3.2142857142857144,4.253968253968254,True
+dengan_koreksi,SMA,9,Regular,M,2026-08-31,10.0,9.777777777777779,False
+dengan_koreksi,SMA,9,Regular,M,2026-09-07,14.0,10.0,False
+dengan_koreksi,SMA,9,Regular,M,2026-09-14,4.0,10.444444444444445,False
+dengan_koreksi,SMA,9,Regular,M,2026-09-21,4.0,9.555555555555555,False
+dengan_koreksi,SMA,9,Regular,M,2026-09-28,4.0,8.777777777777779,False
+dengan_koreksi,SMA,9,Regular,M,2026-10-05,4.571428571428571,7.666666666666667,True
+dengan_koreksi,SMA,9,Regular,M,2026-10-12,4.0,6.9523809523809526,True
+dengan_koreksi,SMA,9,Regular,M,2026-10-19,7.428571428571429,6.841269841269841,True
+dengan_koreksi,SMA,9,Regular,L,2026-08-31,12.0,6.333333333333333,False
+dengan_koreksi,SMA,9,Regular,L,2026-09-07,7.0,7.444444444444445,False
+dengan_koreksi,SMA,9,Regular,L,2026-09-14,5.0,7.555555555555555,False
+dengan_koreksi,SMA,9,Regular,L,2026-09-21,4.0,7.333333333333333,False
+dengan_koreksi,SMA,9,Regular,L,2026-09-28,2.0,6.555555555555555,False
+dengan_koreksi,SMA,9,Regular,L,2026-10-05,10.785714285714286,6.222222222222222,True
+dengan_koreksi,SMA,9,Regular,L,2026-10-12,5.5,6.642857142857142,True
+dengan_koreksi,SMA,9,Regular,L,2026-10-19,9.714285714285715,6.476190476190476,True
+dengan_koreksi,SMA,9,Regular,XL,2026-08-31,7.0,4.666666666666667,False
+dengan_koreksi,SMA,9,Regular,XL,2026-09-07,7.0,5.111111111111111,False
+dengan_koreksi,SMA,9,Regular,XL,2026-09-14,4.0,5.666666666666667,False
+dengan_koreksi,SMA,9,Regular,XL,2026-09-21,4.0,5.888888888888889,False
+dengan_koreksi,SMA,9,Regular,XL,2026-09-28,8.0,5.555555555555555,False
+dengan_koreksi,SMA,9,Regular,XL,2026-10-05,2.642857142857143,6.111111111111111,True
+dengan_koreksi,SMA,9,Regular,XL,2026-10-12,4.5,5.84920634920635,True
+dengan_koreksi,SMA,9,Regular,XL,2026-10-19,3.8571428571428577,5.904761904761904,True
+dengan_koreksi,SMA,9,Regular,XXL,2026-08-31,6.0,2.3333333333333335,False
+dengan_koreksi,SMA,9,Regular,XXL,2026-09-07,2.0,3.0,False
+dengan_koreksi,SMA,9,Regular,XXL,2026-09-14,2.0,2.888888888888889,False
+dengan_koreksi,SMA,9,Regular,XXL,2026-09-21,0.0,2.888888888888889,False
+dengan_koreksi,SMA,9,Regular,XXL,2026-09-28,3.0,2.111111111111111,False
+dengan_koreksi,SMA,9,Regular,XXL,2026-10-05,3.2857142857142856,2.3333333333333335,True
+dengan_koreksi,SMA,9,Regular,XXL,2026-10-12,2.0,2.365079365079365,True
+dengan_koreksi,SMA,9,Regular,XXL,2026-10-19,1.7142857142857142,2.253968253968254,True
+dengan_koreksi,SMA,9,Boxy,S,2026-08-31,8.0,2.888888888888889,False
+dengan_koreksi,SMA,9,Boxy,S,2026-09-07,6.0,3.7777777777777777,False
+dengan_koreksi,SMA,9,Boxy,S,2026-09-14,3.0,4.333333333333333,False
+dengan_koreksi,SMA,9,Boxy,S,2026-09-21,1.0,4.444444444444445,False
+dengan_koreksi,SMA,9,Boxy,S,2026-09-28,2.0,4.333333333333333,False
+dengan_koreksi,SMA,9,Boxy,S,2026-10-05,1.25,4.111111111111111,True
+dengan_koreksi,SMA,9,Boxy,S,2026-10-12,1.75,3.6944444444444446,True
+dengan_koreksi,SMA,9,Boxy,S,2026-10-19,1.5,3.4444444444444446,True
+dengan_koreksi,SMA,9,Boxy,M,2026-08-31,10.0,7.777777777777778,False
+dengan_koreksi,SMA,9,Boxy,M,2026-09-07,16.0,8.222222222222221,False
+dengan_koreksi,SMA,9,Boxy,M,2026-09-14,7.0,9.0,False
+dengan_koreksi,SMA,9,Boxy,M,2026-09-21,6.0,8.777777777777779,False
+dengan_koreksi,SMA,9,Boxy,M,2026-09-28,9.0,8.555555555555555,False
+dengan_koreksi,SMA,9,Boxy,M,2026-10-05,1.8928571428571428,8.444444444444445,True
+dengan_koreksi,SMA,9,Boxy,M,2026-10-12,6.25,8.099206349206348,True
+dengan_koreksi,SMA,9,Boxy,M,2026-10-19,6.357142857142858,8.126984126984127,True
+dengan_koreksi,SMA,9,Boxy,L,2026-08-31,16.0,8.555555555555555,False
+dengan_koreksi,SMA,9,Boxy,L,2026-09-07,3.0,9.666666666666666,False
+dengan_koreksi,SMA,9,Boxy,L,2026-09-14,5.0,8.88888888888889,False
+dengan_koreksi,SMA,9,Boxy,L,2026-09-21,4.0,8.222222222222221,False
+dengan_koreksi,SMA,9,Boxy,L,2026-09-28,4.0,7.777777777777778,False
+dengan_koreksi,SMA,9,Boxy,L,2026-10-05,3.571428571428571,6.222222222222222,True
+dengan_koreksi,SMA,9,Boxy,L,2026-10-12,4.0,6.063492063492063,True
+dengan_koreksi,SMA,9,Boxy,L,2026-10-19,4.428571428571429,5.73015873015873,True
+dengan_koreksi,SMA,9,Boxy,XL,2026-08-31,5.0,7.111111111111111,False
+dengan_koreksi,SMA,9,Boxy,XL,2026-09-07,8.0,7.111111111111111,False
+dengan_koreksi,SMA,9,Boxy,XL,2026-09-14,5.0,7.333333333333333,False
+dengan_koreksi,SMA,9,Boxy,XL,2026-09-21,4.0,7.222222222222222,False
+dengan_koreksi,SMA,9,Boxy,XL,2026-09-28,3.0,6.777777777777778,False
+dengan_koreksi,SMA,9,Boxy,XL,2026-10-05,5.642857142857143,6.222222222222222,True
+dengan_koreksi,SMA,9,Boxy,XL,2026-10-12,4.5,5.9603174603174605,True
+dengan_koreksi,SMA,9,Boxy,XL,2026-10-19,3.8571428571428577,5.238095238095237,True
+dengan_koreksi,SMA,9,Boxy,XXL,2026-08-31,1.0,2.4444444444444446,False
+dengan_koreksi,SMA,9,Boxy,XXL,2026-09-07,3.0,2.111111111111111,False
+dengan_koreksi,SMA,9,Boxy,XXL,2026-09-14,1.0,2.2222222222222223,False
+dengan_koreksi,SMA,9,Boxy,XXL,2026-09-21,2.0,1.6666666666666667,False
+dengan_koreksi,SMA,9,Boxy,XXL,2026-09-28,0.0,1.6666666666666667,False
+dengan_koreksi,SMA,9,Boxy,XXL,2026-10-05,1.1428571428571428,1.6666666666666667,True
+dengan_koreksi,SMA,9,Boxy,XXL,2026-10-12,1.0,1.4603174603174602,True
+dengan_koreksi,SMA,9,Boxy,XXL,2026-10-19,0.8571428571428571,1.2380952380952381,True
+dengan_koreksi,SMA,9,Oversize,S,2026-08-31,8.0,2.7777777777777777,False
+dengan_koreksi,SMA,9,Oversize,S,2026-09-07,0.0,3.3333333333333335,False
+dengan_koreksi,SMA,9,Oversize,S,2026-09-14,3.0,2.5555555555555554,False
+dengan_koreksi,SMA,9,Oversize,S,2026-09-21,0.0,2.5555555555555554,False
+dengan_koreksi,SMA,9,Oversize,S,2026-09-28,1.0,2.111111111111111,False
+dengan_koreksi,SMA,9,Oversize,S,2026-10-05,3.25,2.0,True
+dengan_koreksi,SMA,9,Oversize,S,2026-10-12,1.75,2.138888888888889,True
+dengan_koreksi,SMA,9,Oversize,S,2026-10-19,1.5,2.0,True
+dengan_koreksi,SMA,9,Oversize,M,2026-08-31,8.0,6.888888888888889,False
+dengan_koreksi,SMA,9,Oversize,M,2026-09-07,3.0,7.333333333333333,False
+dengan_koreksi,SMA,9,Oversize,M,2026-09-14,3.0,6.888888888888889,False
+dengan_koreksi,SMA,9,Oversize,M,2026-09-21,3.0,6.222222222222222,False
+dengan_koreksi,SMA,9,Oversize,M,2026-09-28,4.0,6.0,False
+dengan_koreksi,SMA,9,Oversize,M,2026-10-05,5.535714285714286,5.666666666666667,True
+dengan_koreksi,SMA,9,Oversize,M,2026-10-12,3.75,5.170634920634921,True
+dengan_koreksi,SMA,9,Oversize,M,2026-10-19,3.2142857142857144,5.031746031746032,True
+dengan_koreksi,SMA,9,Oversize,L,2026-08-31,23.0,6.222222222222222,False
+dengan_koreksi,SMA,9,Oversize,L,2026-09-07,7.0,8.333333333333334,False
+dengan_koreksi,SMA,9,Oversize,L,2026-09-14,6.0,8.11111111111111,False
+dengan_koreksi,SMA,9,Oversize,L,2026-09-21,0.0,7.777777777777778,False
+dengan_koreksi,SMA,9,Oversize,L,2026-09-28,7.0,7.0,False
+dengan_koreksi,SMA,9,Oversize,L,2026-10-05,6.714285714285714,7.444444444444445,True
+dengan_koreksi,SMA,9,Oversize,L,2026-10-12,5.0,7.746031746031745,True
+dengan_koreksi,SMA,9,Oversize,L,2026-10-19,7.285714285714286,7.523809523809525,True
+dengan_koreksi,SMA,9,Oversize,XL,2026-08-31,7.0,5.555555555555555,False
+dengan_koreksi,SMA,9,Oversize,XL,2026-09-07,3.0,5.666666666666667,False
+dengan_koreksi,SMA,9,Oversize,XL,2026-09-14,6.0,5.444444444444445,False
+dengan_koreksi,SMA,9,Oversize,XL,2026-09-21,2.0,6.0,False
+dengan_koreksi,SMA,9,Oversize,XL,2026-09-28,5.0,5.777777777777778,False
+dengan_koreksi,SMA,9,Oversize,XL,2026-10-05,5.642857142857143,5.555555555555555,True
+dengan_koreksi,SMA,9,Oversize,XL,2026-10-12,4.5,5.515873015873016,True
+dengan_koreksi,SMA,9,Oversize,XL,2026-10-19,4.857142857142858,5.238095238095237,True
+dengan_koreksi,SMA,9,Oversize,XXL,2026-08-31,1.0,1.6666666666666667,False
+dengan_koreksi,SMA,9,Oversize,XXL,2026-09-07,1.0,1.7777777777777777,False
+dengan_koreksi,SMA,9,Oversize,XXL,2026-09-14,2.0,1.6666666666666667,False
+dengan_koreksi,SMA,9,Oversize,XXL,2026-09-21,2.0,1.4444444444444444,False
+dengan_koreksi,SMA,9,Oversize,XXL,2026-09-28,0.0,1.6666666666666667,False
+dengan_koreksi,SMA,9,Oversize,XXL,2026-10-05,1.1785714285714286,1.5555555555555556,True
+dengan_koreksi,SMA,9,Oversize,XXL,2026-10-12,1.25,1.242063492063492,True
+dengan_koreksi,SMA,9,Oversize,XXL,2026-10-19,1.0714285714285714,1.380952380952381,True
+dengan_koreksi,SMA,9,Crop Top,S,2026-08-31,3.0,1.0,False
+dengan_koreksi,SMA,9,Crop Top,S,2026-09-07,2.0,1.3333333333333333,False
+dengan_koreksi,SMA,9,Crop Top,S,2026-09-14,0.0,1.5555555555555556,False
+dengan_koreksi,SMA,9,Crop Top,S,2026-09-21,4.0,1.3333333333333333,False
+dengan_koreksi,SMA,9,Crop Top,S,2026-09-28,3.0,1.7777777777777777,False
+dengan_koreksi,SMA,9,Crop Top,S,2026-10-05,0.25,1.8888888888888888,True
+dengan_koreksi,SMA,9,Crop Top,S,2026-10-12,1.75,1.9166666666666667,True
+dengan_koreksi,SMA,9,Crop Top,S,2026-10-19,1.5,1.8888888888888888,True
+dengan_koreksi,SMA,9,Crop Top,M,2026-08-31,5.0,2.3333333333333335,False
+dengan_koreksi,SMA,9,Crop Top,M,2026-09-07,3.0,2.5555555555555554,False
+dengan_koreksi,SMA,9,Crop Top,M,2026-09-14,4.0,2.888888888888889,False
+dengan_koreksi,SMA,9,Crop Top,M,2026-09-21,3.0,3.111111111111111,False
+dengan_koreksi,SMA,9,Crop Top,M,2026-09-28,7.0,3.2222222222222223,False
+dengan_koreksi,SMA,9,Crop Top,M,2026-10-05,1.5357142857142856,3.4444444444444446,True
+dengan_koreksi,SMA,9,Crop Top,M,2026-10-12,3.75,3.615079365079365,True
+dengan_koreksi,SMA,9,Crop Top,M,2026-10-19,4.214285714285714,4.031746031746032,True
+dengan_koreksi,SMA,9,Crop Top,L,2026-08-31,8.0,2.888888888888889,False
+dengan_koreksi,SMA,9,Crop Top,L,2026-09-07,6.0,3.4444444444444446,False
+dengan_koreksi,SMA,9,Crop Top,L,2026-09-14,7.0,4.0,False
+dengan_koreksi,SMA,9,Crop Top,L,2026-09-21,3.0,4.111111111111111,False
+dengan_koreksi,SMA,9,Crop Top,L,2026-09-28,1.0,4.444444444444445,False
+dengan_koreksi,SMA,9,Crop Top,L,2026-10-05,2.4642857142857144,4.444444444444445,True
+dengan_koreksi,SMA,9,Crop Top,L,2026-10-12,3.25,4.384920634920635,True
+dengan_koreksi,SMA,9,Crop Top,L,2026-10-19,2.7857142857142856,3.857142857142857,True
+dengan_koreksi,SMA,9,Crop Top,XL,2026-08-31,5.0,2.7777777777777777,False
+dengan_koreksi,SMA,9,Crop Top,XL,2026-09-07,1.0,2.888888888888889,False
+dengan_koreksi,SMA,9,Crop Top,XL,2026-09-14,1.0,3.0,False
+dengan_koreksi,SMA,9,Crop Top,XL,2026-09-21,1.0,2.6666666666666665,False
+dengan_koreksi,SMA,9,Crop Top,XL,2026-09-28,2.0,1.6666666666666667,False
+dengan_koreksi,SMA,9,Crop Top,XL,2026-10-05,1.1785714285714286,1.5555555555555556,True
+dengan_koreksi,SMA,9,Crop Top,XL,2026-10-12,1.25,1.6865079365079365,True
+dengan_koreksi,SMA,9,Crop Top,XL,2026-10-19,1.0714285714285714,1.6031746031746033,True
+dengan_koreksi,SMA,9,Crop Top,XXL,2026-08-31,1.0,0.4444444444444444,False
+dengan_koreksi,SMA,9,Crop Top,XXL,2026-09-07,0.0,0.5555555555555556,False
+dengan_koreksi,SMA,9,Crop Top,XXL,2026-09-14,0.0,0.4444444444444444,False
+dengan_koreksi,SMA,9,Crop Top,XXL,2026-09-21,2.0,0.4444444444444444,False
+dengan_koreksi,SMA,9,Crop Top,XXL,2026-09-28,0.0,0.5555555555555556,False
+dengan_koreksi,SMA,9,Crop Top,XXL,2026-10-05,1.1071428571428572,0.5555555555555556,True
+dengan_koreksi,SMA,9,Crop Top,XXL,2026-10-12,0.75,0.6785714285714286,True
+dengan_koreksi,SMA,9,Crop Top,XXL,2026-10-19,0.6428571428571428,0.5396825396825398,True
+dengan_koreksi,WMA,12,Regular,S,2026-08-31,6.0,3.1153846153846154,False
+dengan_koreksi,WMA,12,Regular,S,2026-09-07,6.0,3.5128205128205128,False
+dengan_koreksi,WMA,12,Regular,S,2026-09-14,1.0,3.884615384615384,False
+dengan_koreksi,WMA,12,Regular,S,2026-09-21,2.0,3.474358974358974,False
+dengan_koreksi,WMA,12,Regular,S,2026-09-28,6.0,3.3333333333333335,False
+dengan_koreksi,WMA,12,Regular,S,2026-10-05,6.535714285714286,3.782051282051282,True
+dengan_koreksi,WMA,12,Regular,S,2026-10-12,3.75,4.249084249084249,True
+dengan_koreksi,WMA,12,Regular,S,2026-10-19,3.2142857142857144,4.25503663003663,True
+dengan_koreksi,WMA,12,Regular,M,2026-08-31,10.0,9.628205128205128,False
+dengan_koreksi,WMA,12,Regular,M,2026-09-07,14.0,9.641025641025639,False
+dengan_koreksi,WMA,12,Regular,M,2026-09-14,4.0,10.294871794871796,False
+dengan_koreksi,WMA,12,Regular,M,2026-09-21,4.0,9.307692307692308,False
+dengan_koreksi,WMA,12,Regular,M,2026-09-28,4.0,8.435897435897436,False
+dengan_koreksi,WMA,12,Regular,M,2026-10-05,4.571428571428571,7.615384615384615,True
+dengan_koreksi,WMA,12,Regular,M,2026-10-12,4.0,6.95970695970696,True
+dengan_koreksi,WMA,12,Regular,M,2026-10-19,7.428571428571429,6.311355311355311,True
+dengan_koreksi,WMA,12,Regular,L,2026-08-31,12.0,6.487179487179487,False
+dengan_koreksi,WMA,12,Regular,L,2026-09-07,7.0,7.346153846153847,False
+dengan_koreksi,WMA,12,Regular,L,2026-09-14,5.0,7.384615384615385,False
+dengan_koreksi,WMA,12,Regular,L,2026-09-21,4.0,7.115384615384615,False
+dengan_koreksi,WMA,12,Regular,L,2026-09-28,2.0,6.692307692307692,False
+dengan_koreksi,WMA,12,Regular,L,2026-10-05,10.785714285714286,5.935897435897436,True
+dengan_koreksi,WMA,12,Regular,L,2026-10-12,5.5,6.582417582417583,True
+dengan_koreksi,WMA,12,Regular,L,2026-10-19,9.714285714285715,6.367216117216118,True
+dengan_koreksi,WMA,12,Regular,XL,2026-08-31,7.0,5.179487179487179,False
+dengan_koreksi,WMA,12,Regular,XL,2026-09-07,7.0,5.538461538461538,False
+dengan_koreksi,WMA,12,Regular,XL,2026-09-14,4.0,5.8589743589743595,False
+dengan_koreksi,WMA,12,Regular,XL,2026-09-21,4.0,5.666666666666667,False
+dengan_koreksi,WMA,12,Regular,XL,2026-09-28,8.0,5.512820512820513,False
+dengan_koreksi,WMA,12,Regular,XL,2026-10-05,2.642857142857143,5.961538461538462,True
+dengan_koreksi,WMA,12,Regular,XL,2026-10-12,4.5,5.509157509157509,True
+dengan_koreksi,WMA,12,Regular,XL,2026-10-19,3.8571428571428577,5.334249084249084,True
+dengan_koreksi,WMA,12,Regular,XXL,2026-08-31,6.0,2.230769230769231,False
+dengan_koreksi,WMA,12,Regular,XXL,2026-09-07,2.0,2.8205128205128207,False
+dengan_koreksi,WMA,12,Regular,XXL,2026-09-14,2.0,2.730769230769231,False
+dengan_koreksi,WMA,12,Regular,XXL,2026-09-21,0.0,2.641025641025641,False
+dengan_koreksi,WMA,12,Regular,XXL,2026-09-28,3.0,2.2435897435897436,False
+dengan_koreksi,WMA,12,Regular,XXL,2026-10-05,3.2857142857142856,2.3076923076923075,True
+dengan_koreksi,WMA,12,Regular,XXL,2026-10-12,2.0,2.4157509157509156,True
+dengan_koreksi,WMA,12,Regular,XXL,2026-10-19,1.7142857142857142,2.3095238095238093,True
+dengan_koreksi,WMA,12,Boxy,S,2026-08-31,8.0,3.4615384615384612,False
+dengan_koreksi,WMA,12,Boxy,S,2026-09-07,6.0,4.166666666666666,False
+dengan_koreksi,WMA,12,Boxy,S,2026-09-14,3.0,4.512820512820513,False
+dengan_koreksi,WMA,12,Boxy,S,2026-09-21,1.0,4.423076923076923,False
+dengan_koreksi,WMA,12,Boxy,S,2026-09-28,2.0,4.0256410256410255,False
+dengan_koreksi,WMA,12,Boxy,S,2026-10-05,1.25,3.769230769230769,True
+dengan_koreksi,WMA,12,Boxy,S,2026-10-12,1.75,3.3846153846153846,True
+dengan_koreksi,WMA,12,Boxy,S,2026-10-19,1.5,3.0865384615384617,True
+dengan_koreksi,WMA,12,Boxy,M,2026-08-31,10.0,7.756410256410256,False
+dengan_koreksi,WMA,12,Boxy,M,2026-09-07,16.0,8.051282051282051,False
+dengan_koreksi,WMA,12,Boxy,M,2026-09-14,7.0,9.320512820512821,False
+dengan_koreksi,WMA,12,Boxy,M,2026-09-21,6.0,9.064102564102564,False
+dengan_koreksi,WMA,12,Boxy,M,2026-09-28,9.0,8.666666666666668,False
+dengan_koreksi,WMA,12,Boxy,M,2026-10-05,1.8928571428571428,8.73076923076923,True
+dengan_koreksi,WMA,12,Boxy,M,2026-10-12,6.25,7.701465201465202,True
+dengan_koreksi,WMA,12,Boxy,M,2026-10-19,6.357142857142858,7.433608058608058,True
+dengan_koreksi,WMA,12,Boxy,L,2026-08-31,16.0,8.115384615384615,False
+dengan_koreksi,WMA,12,Boxy,L,2026-09-07,3.0,9.320512820512821,False
+dengan_koreksi,WMA,12,Boxy,L,2026-09-14,5.0,8.423076923076923,False
+dengan_koreksi,WMA,12,Boxy,L,2026-09-21,4.0,7.871794871794871,False
+dengan_koreksi,WMA,12,Boxy,L,2026-09-28,4.0,7.192307692307692,False
+dengan_koreksi,WMA,12,Boxy,L,2026-10-05,3.571428571428571,6.538461538461538,True
+dengan_koreksi,WMA,12,Boxy,L,2026-10-12,4.0,5.895604395604395,True
+dengan_koreksi,WMA,12,Boxy,L,2026-10-19,4.428571428571429,5.413919413919414,True
+dengan_koreksi,WMA,12,Boxy,XL,2026-08-31,5.0,7.217948717948717,False
+dengan_koreksi,WMA,12,Boxy,XL,2026-09-07,8.0,6.923076923076923,False
+dengan_koreksi,WMA,12,Boxy,XL,2026-09-14,5.0,7.102564102564102,False
+dengan_koreksi,WMA,12,Boxy,XL,2026-09-21,4.0,6.820512820512819,False
+dengan_koreksi,WMA,12,Boxy,XL,2026-09-28,3.0,6.384615384615385,False
+dengan_koreksi,WMA,12,Boxy,XL,2026-10-05,5.642857142857143,5.807692307692308,True
+dengan_koreksi,WMA,12,Boxy,XL,2026-10-12,4.5,5.675824175824176,True
+dengan_koreksi,WMA,12,Boxy,XL,2026-10-19,3.8571428571428577,5.372710622710622,True
+dengan_koreksi,WMA,12,Boxy,XXL,2026-08-31,1.0,2.269230769230769,False
+dengan_koreksi,WMA,12,Boxy,XXL,2026-09-07,3.0,2.0,False
+dengan_koreksi,WMA,12,Boxy,XXL,2026-09-14,1.0,2.051282051282051,False
+dengan_koreksi,WMA,12,Boxy,XXL,2026-09-21,2.0,1.8461538461538463,False
+dengan_koreksi,WMA,12,Boxy,XXL,2026-09-28,0.0,1.807692307692308,False
+dengan_koreksi,WMA,12,Boxy,XXL,2026-10-05,1.1428571428571428,1.4871794871794872,True
+dengan_koreksi,WMA,12,Boxy,XXL,2026-10-12,1.0,1.3681318681318682,True
+dengan_koreksi,WMA,12,Boxy,XXL,2026-10-19,0.8571428571428571,1.2893772893772892,True
+dengan_koreksi,WMA,12,Oversize,S,2026-08-31,8.0,2.4358974358974357,False
+dengan_koreksi,WMA,12,Oversize,S,2026-09-07,0.0,3.217948717948718,False
+dengan_koreksi,WMA,12,Oversize,S,2026-09-14,3.0,2.717948717948718,False
+dengan_koreksi,WMA,12,Oversize,S,2026-09-21,0.0,2.6923076923076925,False
+dengan_koreksi,WMA,12,Oversize,S,2026-09-28,1.0,2.230769230769231,False
+dengan_koreksi,WMA,12,Oversize,S,2026-10-05,3.25,1.9615384615384612,True
+dengan_koreksi,WMA,12,Oversize,S,2026-10-12,1.75,2.1153846153846154,True
+dengan_koreksi,WMA,12,Oversize,S,2026-10-19,1.5,2.03525641025641,True
+dengan_koreksi,WMA,12,Oversize,M,2026-08-31,8.0,6.987179487179487,False
+dengan_koreksi,WMA,12,Oversize,M,2026-09-07,3.0,7.1923076923076925,False
+dengan_koreksi,WMA,12,Oversize,M,2026-09-14,3.0,6.589743589743589,False
+dengan_koreksi,WMA,12,Oversize,M,2026-09-21,3.0,6.038461538461538,False
+dengan_koreksi,WMA,12,Oversize,M,2026-09-28,4.0,5.5256410256410255,False
+dengan_koreksi,WMA,12,Oversize,M,2026-10-05,5.535714285714286,5.179487179487179,True
+dengan_koreksi,WMA,12,Oversize,M,2026-10-12,3.75,5.108058608058608,True
+dengan_koreksi,WMA,12,Oversize,M,2026-10-19,3.2142857142857144,4.806318681318682,True
+dengan_koreksi,WMA,12,Oversize,L,2026-08-31,23.0,6.32051282051282,False
+dengan_koreksi,WMA,12,Oversize,L,2026-09-07,7.0,8.846153846153847,False
+dengan_koreksi,WMA,12,Oversize,L,2026-09-14,6.0,8.743589743589743,False
+dengan_koreksi,WMA,12,Oversize,L,2026-09-21,0.0,8.435897435897434,False
+dengan_koreksi,WMA,12,Oversize,L,2026-09-28,7.0,7.256410256410256,False
+dengan_koreksi,WMA,12,Oversize,L,2026-10-05,6.714285714285714,7.205128205128206,True
+dengan_koreksi,WMA,12,Oversize,L,2026-10-12,5.0,7.135531135531135,True
+dengan_koreksi,WMA,12,Oversize,L,2026-10-19,7.285714285714286,6.831501831501832,True
+dengan_koreksi,WMA,12,Oversize,XL,2026-08-31,7.0,5.897435897435898,False
+dengan_koreksi,WMA,12,Oversize,XL,2026-09-07,3.0,6.064102564102564,False
+dengan_koreksi,WMA,12,Oversize,XL,2026-09-14,6.0,5.653846153846154,False
+dengan_koreksi,WMA,12,Oversize,XL,2026-09-21,2.0,5.717948717948717,False
+dengan_koreksi,WMA,12,Oversize,XL,2026-09-28,5.0,5.179487179487179,False
+dengan_koreksi,WMA,12,Oversize,XL,2026-10-05,5.642857142857143,5.153846153846153,True
+dengan_koreksi,WMA,12,Oversize,XL,2026-10-12,4.5,5.227106227106227,True
+dengan_koreksi,WMA,12,Oversize,XL,2026-10-19,4.857142857142858,5.065018315018315,True
+dengan_koreksi,WMA,12,Oversize,XXL,2026-08-31,1.0,1.6923076923076923,False
+dengan_koreksi,WMA,12,Oversize,XXL,2026-09-07,1.0,1.6153846153846154,False
+dengan_koreksi,WMA,12,Oversize,XXL,2026-09-14,2.0,1.5256410256410255,False
+dengan_koreksi,WMA,12,Oversize,XXL,2026-09-21,2.0,1.5897435897435899,False
+dengan_koreksi,WMA,12,Oversize,XXL,2026-09-28,0.0,1.653846153846154,False
+dengan_koreksi,WMA,12,Oversize,XXL,2026-10-05,1.1785714285714286,1.3846153846153846,True
+dengan_koreksi,WMA,12,Oversize,XXL,2026-10-12,1.25,1.3223443223443225,True
+dengan_koreksi,WMA,12,Oversize,XXL,2026-10-19,1.0714285714285714,1.3072344322344323,True
+dengan_koreksi,WMA,12,Crop Top,S,2026-08-31,3.0,1.2179487179487178,False
+dengan_koreksi,WMA,12,Crop Top,S,2026-09-07,2.0,1.4871794871794872,False
+dengan_koreksi,WMA,12,Crop Top,S,2026-09-14,0.0,1.5897435897435896,False
+dengan_koreksi,WMA,12,Crop Top,S,2026-09-21,4.0,1.3974358974358974,False
+dengan_koreksi,WMA,12,Crop Top,S,2026-09-28,3.0,1.8333333333333335,False
+dengan_koreksi,WMA,12,Crop Top,S,2026-10-05,0.25,2.0641025641025643,True
+dengan_koreksi,WMA,12,Crop Top,S,2026-10-12,1.75,1.8333333333333333,True
+dengan_koreksi,WMA,12,Crop Top,S,2026-10-19,1.5,1.8557692307692308,True
+dengan_koreksi,WMA,12,Crop Top,M,2026-08-31,5.0,2.4615384615384617,False
+dengan_koreksi,WMA,12,Crop Top,M,2026-09-07,3.0,2.884615384615384,False
+dengan_koreksi,WMA,12,Crop Top,M,2026-09-14,4.0,2.9615384615384617,False
+dengan_koreksi,WMA,12,Crop Top,M,2026-09-21,3.0,3.1538461538461537,False
+dengan_koreksi,WMA,12,Crop Top,M,2026-09-28,7.0,3.1923076923076925,False
+dengan_koreksi,WMA,12,Crop Top,M,2026-10-05,1.5357142857142856,3.8461538461538463,True
+dengan_koreksi,WMA,12,Crop Top,M,2026-10-12,3.75,3.56959706959707,True
+dengan_koreksi,WMA,12,Crop Top,M,2026-10-19,4.214285714285714,3.6396520146520146,True
+dengan_koreksi,WMA,12,Crop Top,L,2026-08-31,8.0,2.7948717948717947,False
+dengan_koreksi,WMA,12,Crop Top,L,2026-09-07,6.0,3.6538461538461537,False
+dengan_koreksi,WMA,12,Crop Top,L,2026-09-14,7.0,4.115384615384616,False
+dengan_koreksi,WMA,12,Crop Top,L,2026-09-21,3.0,4.666666666666666,False
+dengan_koreksi,WMA,12,Crop Top,L,2026-09-28,1.0,4.5256410256410255,False
+dengan_koreksi,WMA,12,Crop Top,L,2026-10-05,2.4642857142857144,4.076923076923077,True
+dengan_koreksi,WMA,12,Crop Top,L,2026-10-12,3.25,3.8534798534798536,True
+dengan_koreksi,WMA,12,Crop Top,L,2026-10-19,2.7857142857142856,3.7962454212454215,True
+dengan_koreksi,WMA,12,Crop Top,XL,2026-08-31,5.0,2.333333333333333,False
+dengan_koreksi,WMA,12,Crop Top,XL,2026-09-07,1.0,2.7564102564102564,False
+dengan_koreksi,WMA,12,Crop Top,XL,2026-09-14,1.0,2.5,False
+dengan_koreksi,WMA,12,Crop Top,XL,2026-09-21,1.0,2.230769230769231,False
+dengan_koreksi,WMA,12,Crop Top,XL,2026-09-28,2.0,1.9743589743589742,False
+dengan_koreksi,WMA,12,Crop Top,XL,2026-10-05,1.1785714285714286,1.9102564102564104,True
+dengan_koreksi,WMA,12,Crop Top,XL,2026-10-12,1.25,1.6941391941391943,True
+dengan_koreksi,WMA,12,Crop Top,XL,2026-10-19,1.0714285714285714,1.52518315018315,True
+dengan_koreksi,WMA,12,Crop Top,XXL,2026-08-31,1.0,0.4358974358974359,False
+dengan_koreksi,WMA,12,Crop Top,XXL,2026-09-07,0.0,0.5128205128205128,False
+dengan_koreksi,WMA,12,Crop Top,XXL,2026-09-14,0.0,0.4487179487179487,False
+dengan_koreksi,WMA,12,Crop Top,XXL,2026-09-21,2.0,0.3846153846153846,False
+dengan_koreksi,WMA,12,Crop Top,XXL,2026-09-28,0.0,0.6282051282051282,False
+dengan_koreksi,WMA,12,Crop Top,XXL,2026-10-05,1.1071428571428572,0.5384615384615384,True
+dengan_koreksi,WMA,12,Crop Top,XXL,2026-10-12,0.75,0.6318681318681318,True
+dengan_koreksi,WMA,12,Crop Top,XXL,2026-10-19,0.6428571428571428,0.6561355311355311,True
+tanpa_koreksi,SMA,9,Regular,S,2026-08-31,6.0,2.4444444444444446,False
+tanpa_koreksi,SMA,9,Regular,S,2026-09-07,6.0,3.111111111111111,False
+tanpa_koreksi,SMA,9,Regular,S,2026-09-14,1.0,3.6666666666666665,False
+tanpa_koreksi,SMA,9,Regular,S,2026-09-21,2.0,3.3333333333333335,False
+tanpa_koreksi,SMA,9,Regular,S,2026-09-28,6.0,3.4444444444444446,False
+tanpa_koreksi,SMA,9,Regular,S,2026-10-05,6.0,3.7777777777777777,True
+tanpa_koreksi,SMA,9,Regular,S,2026-10-12,0.0,4.111111111111111,True
+tanpa_koreksi,SMA,9,Regular,S,2026-10-19,0.0,3.7777777777777777,True
+tanpa_koreksi,SMA,9,Regular,M,2026-08-31,10.0,9.777777777777779,False
+tanpa_koreksi,SMA,9,Regular,M,2026-09-07,14.0,10.0,False
+tanpa_koreksi,SMA,9,Regular,M,2026-09-14,4.0,10.444444444444445,False
+tanpa_koreksi,SMA,9,Regular,M,2026-09-21,4.0,9.555555555555555,False
+tanpa_koreksi,SMA,9,Regular,M,2026-09-28,4.0,8.777777777777779,False
+tanpa_koreksi,SMA,9,Regular,M,2026-10-05,4.0,7.666666666666667,True
+tanpa_koreksi,SMA,9,Regular,M,2026-10-12,0.0,6.888888888888889,True
+tanpa_koreksi,SMA,9,Regular,M,2026-10-19,4.0,6.333333333333333,True
+tanpa_koreksi,SMA,9,Regular,L,2026-08-31,12.0,6.333333333333333,False
+tanpa_koreksi,SMA,9,Regular,L,2026-09-07,7.0,7.444444444444445,False
+tanpa_koreksi,SMA,9,Regular,L,2026-09-14,5.0,7.555555555555555,False
+tanpa_koreksi,SMA,9,Regular,L,2026-09-21,4.0,7.333333333333333,False
+tanpa_koreksi,SMA,9,Regular,L,2026-09-28,2.0,6.555555555555555,False
+tanpa_koreksi,SMA,9,Regular,L,2026-10-05,10.0,6.222222222222222,True
+tanpa_koreksi,SMA,9,Regular,L,2026-10-12,0.0,6.555555555555555,True
+tanpa_koreksi,SMA,9,Regular,L,2026-10-19,5.0,5.777777777777778,True
+tanpa_koreksi,SMA,9,Regular,XL,2026-08-31,7.0,4.666666666666667,False
+tanpa_koreksi,SMA,9,Regular,XL,2026-09-07,7.0,5.111111111111111,False
+tanpa_koreksi,SMA,9,Regular,XL,2026-09-14,4.0,5.666666666666667,False
+tanpa_koreksi,SMA,9,Regular,XL,2026-09-21,4.0,5.888888888888889,False
+tanpa_koreksi,SMA,9,Regular,XL,2026-09-28,8.0,5.555555555555555,False
+tanpa_koreksi,SMA,9,Regular,XL,2026-10-05,2.0,6.111111111111111,True
+tanpa_koreksi,SMA,9,Regular,XL,2026-10-12,0.0,5.777777777777778,True
+tanpa_koreksi,SMA,9,Regular,XL,2026-10-19,0.0,5.333333333333333,True
+tanpa_koreksi,SMA,9,Regular,XXL,2026-08-31,6.0,2.3333333333333335,False
+tanpa_koreksi,SMA,9,Regular,XXL,2026-09-07,2.0,3.0,False
+tanpa_koreksi,SMA,9,Regular,XXL,2026-09-14,2.0,2.888888888888889,False
+tanpa_koreksi,SMA,9,Regular,XXL,2026-09-21,0.0,2.888888888888889,False
+tanpa_koreksi,SMA,9,Regular,XXL,2026-09-28,3.0,2.111111111111111,False
+tanpa_koreksi,SMA,9,Regular,XXL,2026-10-05,3.0,2.3333333333333335,True
+tanpa_koreksi,SMA,9,Regular,XXL,2026-10-12,0.0,2.3333333333333335,True
+tanpa_koreksi,SMA,9,Regular,XXL,2026-10-19,0.0,2.0,True
+tanpa_koreksi,SMA,9,Boxy,S,2026-08-31,8.0,2.888888888888889,False
+tanpa_koreksi,SMA,9,Boxy,S,2026-09-07,6.0,3.7777777777777777,False
+tanpa_koreksi,SMA,9,Boxy,S,2026-09-14,3.0,4.333333333333333,False
+tanpa_koreksi,SMA,9,Boxy,S,2026-09-21,1.0,4.444444444444445,False
+tanpa_koreksi,SMA,9,Boxy,S,2026-09-28,2.0,4.333333333333333,False
+tanpa_koreksi,SMA,9,Boxy,S,2026-10-05,1.0,4.111111111111111,True
+tanpa_koreksi,SMA,9,Boxy,S,2026-10-12,0.0,3.6666666666666665,True
+tanpa_koreksi,SMA,9,Boxy,S,2026-10-19,0.0,3.2222222222222223,True
+tanpa_koreksi,SMA,9,Boxy,M,2026-08-31,10.0,7.777777777777778,False
+tanpa_koreksi,SMA,9,Boxy,M,2026-09-07,16.0,8.222222222222221,False
+tanpa_koreksi,SMA,9,Boxy,M,2026-09-14,7.0,9.0,False
+tanpa_koreksi,SMA,9,Boxy,M,2026-09-21,6.0,8.777777777777779,False
+tanpa_koreksi,SMA,9,Boxy,M,2026-09-28,9.0,8.555555555555555,False
+tanpa_koreksi,SMA,9,Boxy,M,2026-10-05,1.0,8.444444444444445,True
+tanpa_koreksi,SMA,9,Boxy,M,2026-10-12,0.0,8.0,True
+tanpa_koreksi,SMA,9,Boxy,M,2026-10-19,1.0,7.333333333333333,True
+tanpa_koreksi,SMA,9,Boxy,L,2026-08-31,16.0,8.555555555555555,False
+tanpa_koreksi,SMA,9,Boxy,L,2026-09-07,3.0,9.666666666666666,False
+tanpa_koreksi,SMA,9,Boxy,L,2026-09-14,5.0,8.88888888888889,False
+tanpa_koreksi,SMA,9,Boxy,L,2026-09-21,4.0,8.222222222222221,False
+tanpa_koreksi,SMA,9,Boxy,L,2026-09-28,4.0,7.777777777777778,False
+tanpa_koreksi,SMA,9,Boxy,L,2026-10-05,3.0,6.222222222222222,True
+tanpa_koreksi,SMA,9,Boxy,L,2026-10-12,0.0,6.0,True
+tanpa_koreksi,SMA,9,Boxy,L,2026-10-19,1.0,5.222222222222222,True
+tanpa_koreksi,SMA,9,Boxy,XL,2026-08-31,5.0,7.111111111111111,False
+tanpa_koreksi,SMA,9,Boxy,XL,2026-09-07,8.0,7.111111111111111,False
+tanpa_koreksi,SMA,9,Boxy,XL,2026-09-14,5.0,7.333333333333333,False
+tanpa_koreksi,SMA,9,Boxy,XL,2026-09-21,4.0,7.222222222222222,False
+tanpa_koreksi,SMA,9,Boxy,XL,2026-09-28,3.0,6.777777777777778,False
+tanpa_koreksi,SMA,9,Boxy,XL,2026-10-05,5.0,6.222222222222222,True
+tanpa_koreksi,SMA,9,Boxy,XL,2026-10-12,0.0,5.888888888888889,True
+tanpa_koreksi,SMA,9,Boxy,XL,2026-10-19,0.0,4.666666666666667,True
+tanpa_koreksi,SMA,9,Boxy,XXL,2026-08-31,1.0,2.4444444444444446,False
+tanpa_koreksi,SMA,9,Boxy,XXL,2026-09-07,3.0,2.111111111111111,False
+tanpa_koreksi,SMA,9,Boxy,XXL,2026-09-14,1.0,2.2222222222222223,False
+tanpa_koreksi,SMA,9,Boxy,XXL,2026-09-21,2.0,1.6666666666666667,False
+tanpa_koreksi,SMA,9,Boxy,XXL,2026-09-28,0.0,1.6666666666666667,False
+tanpa_koreksi,SMA,9,Boxy,XXL,2026-10-05,1.0,1.6666666666666667,True
+tanpa_koreksi,SMA,9,Boxy,XXL,2026-10-12,0.0,1.4444444444444444,True
+tanpa_koreksi,SMA,9,Boxy,XXL,2026-10-19,0.0,1.1111111111111112,True
+tanpa_koreksi,SMA,9,Oversize,S,2026-08-31,8.0,2.7777777777777777,False
+tanpa_koreksi,SMA,9,Oversize,S,2026-09-07,0.0,3.3333333333333335,False
+tanpa_koreksi,SMA,9,Oversize,S,2026-09-14,3.0,2.5555555555555554,False
+tanpa_koreksi,SMA,9,Oversize,S,2026-09-21,0.0,2.5555555555555554,False
+tanpa_koreksi,SMA,9,Oversize,S,2026-09-28,1.0,2.111111111111111,False
+tanpa_koreksi,SMA,9,Oversize,S,2026-10-05,3.0,2.0,True
+tanpa_koreksi,SMA,9,Oversize,S,2026-10-12,0.0,2.111111111111111,True
+tanpa_koreksi,SMA,9,Oversize,S,2026-10-19,0.0,1.7777777777777777,True
+tanpa_koreksi,SMA,9,Oversize,M,2026-08-31,8.0,6.888888888888889,False
+tanpa_koreksi,SMA,9,Oversize,M,2026-09-07,3.0,7.333333333333333,False
+tanpa_koreksi,SMA,9,Oversize,M,2026-09-14,3.0,6.888888888888889,False
+tanpa_koreksi,SMA,9,Oversize,M,2026-09-21,3.0,6.222222222222222,False
+tanpa_koreksi,SMA,9,Oversize,M,2026-09-28,4.0,6.0,False
+tanpa_koreksi,SMA,9,Oversize,M,2026-10-05,5.0,5.666666666666667,True
+tanpa_koreksi,SMA,9,Oversize,M,2026-10-12,0.0,5.111111111111111,True
+tanpa_koreksi,SMA,9,Oversize,M,2026-10-19,0.0,4.555555555555555,True
+tanpa_koreksi,SMA,9,Oversize,L,2026-08-31,23.0,6.222222222222222,False
+tanpa_koreksi,SMA,9,Oversize,L,2026-09-07,7.0,8.333333333333334,False
+tanpa_koreksi,SMA,9,Oversize,L,2026-09-14,6.0,8.11111111111111,False
+tanpa_koreksi,SMA,9,Oversize,L,2026-09-21,0.0,7.777777777777778,False
+tanpa_koreksi,SMA,9,Oversize,L,2026-09-28,7.0,7.0,False
+tanpa_koreksi,SMA,9,Oversize,L,2026-10-05,6.0,7.444444444444445,True
+tanpa_koreksi,SMA,9,Oversize,L,2026-10-12,0.0,7.666666666666667,True
+tanpa_koreksi,SMA,9,Oversize,L,2026-10-19,3.0,6.888888888888889,True
+tanpa_koreksi,SMA,9,Oversize,XL,2026-08-31,7.0,5.555555555555555,False
+tanpa_koreksi,SMA,9,Oversize,XL,2026-09-07,3.0,5.666666666666667,False
+tanpa_koreksi,SMA,9,Oversize,XL,2026-09-14,6.0,5.444444444444445,False
+tanpa_koreksi,SMA,9,Oversize,XL,2026-09-21,2.0,6.0,False
+tanpa_koreksi,SMA,9,Oversize,XL,2026-09-28,5.0,5.777777777777778,False
+tanpa_koreksi,SMA,9,Oversize,XL,2026-10-05,5.0,5.555555555555555,True
+tanpa_koreksi,SMA,9,Oversize,XL,2026-10-12,0.0,5.444444444444445,True
+tanpa_koreksi,SMA,9,Oversize,XL,2026-10-19,1.0,4.666666666666667,True
+tanpa_koreksi,SMA,9,Oversize,XXL,2026-08-31,1.0,1.6666666666666667,False
+tanpa_koreksi,SMA,9,Oversize,XXL,2026-09-07,1.0,1.7777777777777777,False
+tanpa_koreksi,SMA,9,Oversize,XXL,2026-09-14,2.0,1.6666666666666667,False
+tanpa_koreksi,SMA,9,Oversize,XXL,2026-09-21,2.0,1.4444444444444444,False
+tanpa_koreksi,SMA,9,Oversize,XXL,2026-09-28,0.0,1.6666666666666667,False
+tanpa_koreksi,SMA,9,Oversize,XXL,2026-10-05,1.0,1.5555555555555556,True
+tanpa_koreksi,SMA,9,Oversize,XXL,2026-10-12,0.0,1.2222222222222223,True
+tanpa_koreksi,SMA,9,Oversize,XXL,2026-10-19,0.0,1.2222222222222223,True
+tanpa_koreksi,SMA,9,Crop Top,S,2026-08-31,3.0,1.0,False
+tanpa_koreksi,SMA,9,Crop Top,S,2026-09-07,2.0,1.3333333333333333,False
+tanpa_koreksi,SMA,9,Crop Top,S,2026-09-14,0.0,1.5555555555555556,False
+tanpa_koreksi,SMA,9,Crop Top,S,2026-09-21,4.0,1.3333333333333333,False
+tanpa_koreksi,SMA,9,Crop Top,S,2026-09-28,3.0,1.7777777777777777,False
+tanpa_koreksi,SMA,9,Crop Top,S,2026-10-05,0.0,1.8888888888888888,True
+tanpa_koreksi,SMA,9,Crop Top,S,2026-10-12,0.0,1.8888888888888888,True
+tanpa_koreksi,SMA,9,Crop Top,S,2026-10-19,0.0,1.6666666666666667,True
+tanpa_koreksi,SMA,9,Crop Top,M,2026-08-31,5.0,2.3333333333333335,False
+tanpa_koreksi,SMA,9,Crop Top,M,2026-09-07,3.0,2.5555555555555554,False
+tanpa_koreksi,SMA,9,Crop Top,M,2026-09-14,4.0,2.888888888888889,False
+tanpa_koreksi,SMA,9,Crop Top,M,2026-09-21,3.0,3.111111111111111,False
+tanpa_koreksi,SMA,9,Crop Top,M,2026-09-28,7.0,3.2222222222222223,False
+tanpa_koreksi,SMA,9,Crop Top,M,2026-10-05,1.0,3.4444444444444446,True
+tanpa_koreksi,SMA,9,Crop Top,M,2026-10-12,0.0,3.5555555555555554,True
+tanpa_koreksi,SMA,9,Crop Top,M,2026-10-19,1.0,3.5555555555555554,True
+tanpa_koreksi,SMA,9,Crop Top,L,2026-08-31,8.0,2.888888888888889,False
+tanpa_koreksi,SMA,9,Crop Top,L,2026-09-07,6.0,3.4444444444444446,False
+tanpa_koreksi,SMA,9,Crop Top,L,2026-09-14,7.0,4.0,False
+tanpa_koreksi,SMA,9,Crop Top,L,2026-09-21,3.0,4.111111111111111,False
+tanpa_koreksi,SMA,9,Crop Top,L,2026-09-28,1.0,4.444444444444445,False
+tanpa_koreksi,SMA,9,Crop Top,L,2026-10-05,2.0,4.444444444444445,True
+tanpa_koreksi,SMA,9,Crop Top,L,2026-10-12,0.0,4.333333333333333,True
+tanpa_koreksi,SMA,9,Crop Top,L,2026-10-19,0.0,3.4444444444444446,True
+tanpa_koreksi,SMA,9,Crop Top,XL,2026-08-31,5.0,2.7777777777777777,False
+tanpa_koreksi,SMA,9,Crop Top,XL,2026-09-07,1.0,2.888888888888889,False
+tanpa_koreksi,SMA,9,Crop Top,XL,2026-09-14,1.0,3.0,False
+tanpa_koreksi,SMA,9,Crop Top,XL,2026-09-21,1.0,2.6666666666666665,False
+tanpa_koreksi,SMA,9,Crop Top,XL,2026-09-28,2.0,1.6666666666666667,False
+tanpa_koreksi,SMA,9,Crop Top,XL,2026-10-05,1.0,1.5555555555555556,True
+tanpa_koreksi,SMA,9,Crop Top,XL,2026-10-12,0.0,1.6666666666666667,True
+tanpa_koreksi,SMA,9,Crop Top,XL,2026-10-19,0.0,1.4444444444444444,True
+tanpa_koreksi,SMA,9,Crop Top,XXL,2026-08-31,1.0,0.4444444444444444,False
+tanpa_koreksi,SMA,9,Crop Top,XXL,2026-09-07,0.0,0.5555555555555556,False
+tanpa_koreksi,SMA,9,Crop Top,XXL,2026-09-14,0.0,0.4444444444444444,False
+tanpa_koreksi,SMA,9,Crop Top,XXL,2026-09-21,2.0,0.4444444444444444,False
+tanpa_koreksi,SMA,9,Crop Top,XXL,2026-09-28,0.0,0.5555555555555556,False
+tanpa_koreksi,SMA,9,Crop Top,XXL,2026-10-05,1.0,0.5555555555555556,True
+tanpa_koreksi,SMA,9,Crop Top,XXL,2026-10-12,0.0,0.6666666666666666,True
+tanpa_koreksi,SMA,9,Crop Top,XXL,2026-10-19,0.0,0.4444444444444444,True
+tanpa_koreksi,WMA,12,Regular,S,2026-08-31,6.0,3.1153846153846154,False
+tanpa_koreksi,WMA,12,Regular,S,2026-09-07,6.0,3.5128205128205128,False
+tanpa_koreksi,WMA,12,Regular,S,2026-09-14,1.0,3.884615384615384,False
+tanpa_koreksi,WMA,12,Regular,S,2026-09-21,2.0,3.474358974358974,False
+tanpa_koreksi,WMA,12,Regular,S,2026-09-28,6.0,3.3333333333333335,False
+tanpa_koreksi,WMA,12,Regular,S,2026-10-05,6.0,3.782051282051282,True
+tanpa_koreksi,WMA,12,Regular,S,2026-10-12,0.0,4.166666666666667,True
+tanpa_koreksi,WMA,12,Regular,S,2026-10-19,0.0,3.602564102564102,True
+tanpa_koreksi,WMA,12,Regular,M,2026-08-31,10.0,9.628205128205128,False
+tanpa_koreksi,WMA,12,Regular,M,2026-09-07,14.0,9.641025641025639,False
+tanpa_koreksi,WMA,12,Regular,M,2026-09-14,4.0,10.294871794871796,False
+tanpa_koreksi,WMA,12,Regular,M,2026-09-21,4.0,9.307692307692308,False
+tanpa_koreksi,WMA,12,Regular,M,2026-09-28,4.0,8.435897435897436,False
+tanpa_koreksi,WMA,12,Regular,M,2026-10-05,4.0,7.615384615384615,True
+tanpa_koreksi,WMA,12,Regular,M,2026-10-12,0.0,6.871794871794871,True
+tanpa_koreksi,WMA,12,Regular,M,2026-10-19,4.0,5.615384615384615,True
+tanpa_koreksi,WMA,12,Regular,L,2026-08-31,12.0,6.487179487179487,False
+tanpa_koreksi,WMA,12,Regular,L,2026-09-07,7.0,7.346153846153847,False
+tanpa_koreksi,WMA,12,Regular,L,2026-09-14,5.0,7.384615384615385,False
+tanpa_koreksi,WMA,12,Regular,L,2026-09-21,4.0,7.115384615384615,False
+tanpa_koreksi,WMA,12,Regular,L,2026-09-28,2.0,6.692307692307692,False
+tanpa_koreksi,WMA,12,Regular,L,2026-10-05,10.0,5.935897435897436,True
+tanpa_koreksi,WMA,12,Regular,L,2026-10-12,0.0,6.461538461538462,True
+tanpa_koreksi,WMA,12,Regular,L,2026-10-19,5.0,5.410256410256411,True
+tanpa_koreksi,WMA,12,Regular,XL,2026-08-31,7.0,5.179487179487179,False
+tanpa_koreksi,WMA,12,Regular,XL,2026-09-07,7.0,5.538461538461538,False
+tanpa_koreksi,WMA,12,Regular,XL,2026-09-14,4.0,5.8589743589743595,False
+tanpa_koreksi,WMA,12,Regular,XL,2026-09-21,4.0,5.666666666666667,False
+tanpa_koreksi,WMA,12,Regular,XL,2026-09-28,8.0,5.512820512820513,False
+tanpa_koreksi,WMA,12,Regular,XL,2026-10-05,2.0,5.961538461538462,True
+tanpa_koreksi,WMA,12,Regular,XL,2026-10-12,0.0,5.410256410256411,True
+tanpa_koreksi,WMA,12,Regular,XL,2026-10-19,0.0,4.551282051282051,True
+tanpa_koreksi,WMA,12,Regular,XXL,2026-08-31,6.0,2.230769230769231,False
+tanpa_koreksi,WMA,12,Regular,XXL,2026-09-07,2.0,2.8205128205128207,False
+tanpa_koreksi,WMA,12,Regular,XXL,2026-09-14,2.0,2.730769230769231,False
+tanpa_koreksi,WMA,12,Regular,XXL,2026-09-21,0.0,2.641025641025641,False
+tanpa_koreksi,WMA,12,Regular,XXL,2026-09-28,3.0,2.2435897435897436,False
+tanpa_koreksi,WMA,12,Regular,XXL,2026-10-05,3.0,2.3076923076923075,True
+tanpa_koreksi,WMA,12,Regular,XXL,2026-10-12,0.0,2.371794871794872,True
+tanpa_koreksi,WMA,12,Regular,XXL,2026-10-19,0.0,1.9615384615384617,True
+tanpa_koreksi,WMA,12,Boxy,S,2026-08-31,8.0,3.4615384615384612,False
+tanpa_koreksi,WMA,12,Boxy,S,2026-09-07,6.0,4.166666666666666,False
+tanpa_koreksi,WMA,12,Boxy,S,2026-09-14,3.0,4.512820512820513,False
+tanpa_koreksi,WMA,12,Boxy,S,2026-09-21,1.0,4.423076923076923,False
+tanpa_koreksi,WMA,12,Boxy,S,2026-09-28,2.0,4.0256410256410255,False
+tanpa_koreksi,WMA,12,Boxy,S,2026-10-05,1.0,3.769230769230769,True
+tanpa_koreksi,WMA,12,Boxy,S,2026-10-12,0.0,3.3461538461538463,True
+tanpa_koreksi,WMA,12,Boxy,S,2026-10-19,0.0,2.782051282051282,True
+tanpa_koreksi,WMA,12,Boxy,M,2026-08-31,10.0,7.756410256410256,False
+tanpa_koreksi,WMA,12,Boxy,M,2026-09-07,16.0,8.051282051282051,False
+tanpa_koreksi,WMA,12,Boxy,M,2026-09-14,7.0,9.320512820512821,False
+tanpa_koreksi,WMA,12,Boxy,M,2026-09-21,6.0,9.064102564102564,False
+tanpa_koreksi,WMA,12,Boxy,M,2026-09-28,9.0,8.666666666666668,False
+tanpa_koreksi,WMA,12,Boxy,M,2026-10-05,1.0,8.73076923076923,True
+tanpa_koreksi,WMA,12,Boxy,M,2026-10-12,0.0,7.564102564102564,True
+tanpa_koreksi,WMA,12,Boxy,M,2026-10-19,1.0,6.346153846153846,True
+tanpa_koreksi,WMA,12,Boxy,L,2026-08-31,16.0,8.115384615384615,False
+tanpa_koreksi,WMA,12,Boxy,L,2026-09-07,3.0,9.320512820512821,False
+tanpa_koreksi,WMA,12,Boxy,L,2026-09-14,5.0,8.423076923076923,False
+tanpa_koreksi,WMA,12,Boxy,L,2026-09-21,4.0,7.871794871794871,False
+tanpa_koreksi,WMA,12,Boxy,L,2026-09-28,4.0,7.192307692307692,False
+tanpa_koreksi,WMA,12,Boxy,L,2026-10-05,3.0,6.538461538461538,True
+tanpa_koreksi,WMA,12,Boxy,L,2026-10-12,0.0,5.8076923076923075,True
+tanpa_koreksi,WMA,12,Boxy,L,2026-10-19,1.0,4.717948717948718,True
+tanpa_koreksi,WMA,12,Boxy,XL,2026-08-31,5.0,7.217948717948717,False
+tanpa_koreksi,WMA,12,Boxy,XL,2026-09-07,8.0,6.923076923076923,False
+tanpa_koreksi,WMA,12,Boxy,XL,2026-09-14,5.0,7.102564102564102,False
+tanpa_koreksi,WMA,12,Boxy,XL,2026-09-21,4.0,6.820512820512819,False
+tanpa_koreksi,WMA,12,Boxy,XL,2026-09-28,3.0,6.384615384615385,False
+tanpa_koreksi,WMA,12,Boxy,XL,2026-10-05,5.0,5.807692307692308,True
+tanpa_koreksi,WMA,12,Boxy,XL,2026-10-12,0.0,5.576923076923077,True
+tanpa_koreksi,WMA,12,Boxy,XL,2026-10-19,0.0,4.589743589743589,True
+tanpa_koreksi,WMA,12,Boxy,XXL,2026-08-31,1.0,2.269230769230769,False
+tanpa_koreksi,WMA,12,Boxy,XXL,2026-09-07,3.0,2.0,False
+tanpa_koreksi,WMA,12,Boxy,XXL,2026-09-14,1.0,2.051282051282051,False
+tanpa_koreksi,WMA,12,Boxy,XXL,2026-09-21,2.0,1.8461538461538463,False
+tanpa_koreksi,WMA,12,Boxy,XXL,2026-09-28,0.0,1.807692307692308,False
+tanpa_koreksi,WMA,12,Boxy,XXL,2026-10-05,1.0,1.4871794871794872,True
+tanpa_koreksi,WMA,12,Boxy,XXL,2026-10-12,0.0,1.3461538461538463,True
+tanpa_koreksi,WMA,12,Boxy,XXL,2026-10-19,0.0,1.1153846153846154,True
+tanpa_koreksi,WMA,12,Oversize,S,2026-08-31,8.0,2.4358974358974357,False
+tanpa_koreksi,WMA,12,Oversize,S,2026-09-07,0.0,3.217948717948718,False
+tanpa_koreksi,WMA,12,Oversize,S,2026-09-14,3.0,2.717948717948718,False
+tanpa_koreksi,WMA,12,Oversize,S,2026-09-21,0.0,2.6923076923076925,False
+tanpa_koreksi,WMA,12,Oversize,S,2026-09-28,1.0,2.230769230769231,False
+tanpa_koreksi,WMA,12,Oversize,S,2026-10-05,3.0,1.9615384615384612,True
+tanpa_koreksi,WMA,12,Oversize,S,2026-10-12,0.0,2.076923076923077,True
+tanpa_koreksi,WMA,12,Oversize,S,2026-10-19,0.0,1.7307692307692308,True
+tanpa_koreksi,WMA,12,Oversize,M,2026-08-31,8.0,6.987179487179487,False
+tanpa_koreksi,WMA,12,Oversize,M,2026-09-07,3.0,7.1923076923076925,False
+tanpa_koreksi,WMA,12,Oversize,M,2026-09-14,3.0,6.589743589743589,False
+tanpa_koreksi,WMA,12,Oversize,M,2026-09-21,3.0,6.038461538461538,False
+tanpa_koreksi,WMA,12,Oversize,M,2026-09-28,4.0,5.5256410256410255,False
+tanpa_koreksi,WMA,12,Oversize,M,2026-10-05,5.0,5.179487179487179,True
+tanpa_koreksi,WMA,12,Oversize,M,2026-10-12,0.0,5.0256410256410255,True
+tanpa_koreksi,WMA,12,Oversize,M,2026-10-19,0.0,4.153846153846153,True
+tanpa_koreksi,WMA,12,Oversize,L,2026-08-31,23.0,6.32051282051282,False
+tanpa_koreksi,WMA,12,Oversize,L,2026-09-07,7.0,8.846153846153847,False
+tanpa_koreksi,WMA,12,Oversize,L,2026-09-14,6.0,8.743589743589743,False
+tanpa_koreksi,WMA,12,Oversize,L,2026-09-21,0.0,8.435897435897434,False
+tanpa_koreksi,WMA,12,Oversize,L,2026-09-28,7.0,7.256410256410256,False
+tanpa_koreksi,WMA,12,Oversize,L,2026-10-05,6.0,7.205128205128206,True
+tanpa_koreksi,WMA,12,Oversize,L,2026-10-12,0.0,7.0256410256410255,True
+tanpa_koreksi,WMA,12,Oversize,L,2026-10-19,3.0,5.961538461538462,True
+tanpa_koreksi,WMA,12,Oversize,XL,2026-08-31,7.0,5.897435897435898,False
+tanpa_koreksi,WMA,12,Oversize,XL,2026-09-07,3.0,6.064102564102564,False
+tanpa_koreksi,WMA,12,Oversize,XL,2026-09-14,6.0,5.653846153846154,False
+tanpa_koreksi,WMA,12,Oversize,XL,2026-09-21,2.0,5.717948717948717,False
+tanpa_koreksi,WMA,12,Oversize,XL,2026-09-28,5.0,5.179487179487179,False
+tanpa_koreksi,WMA,12,Oversize,XL,2026-10-05,5.0,5.153846153846153,True
+tanpa_koreksi,WMA,12,Oversize,XL,2026-10-12,0.0,5.128205128205128,True
+tanpa_koreksi,WMA,12,Oversize,XL,2026-10-19,1.0,4.282051282051282,True
+tanpa_koreksi,WMA,12,Oversize,XXL,2026-08-31,1.0,1.6923076923076923,False
+tanpa_koreksi,WMA,12,Oversize,XXL,2026-09-07,1.0,1.6153846153846154,False
+tanpa_koreksi,WMA,12,Oversize,XXL,2026-09-14,2.0,1.5256410256410255,False
+tanpa_koreksi,WMA,12,Oversize,XXL,2026-09-21,2.0,1.5897435897435899,False
+tanpa_koreksi,WMA,12,Oversize,XXL,2026-09-28,0.0,1.653846153846154,False
+tanpa_koreksi,WMA,12,Oversize,XXL,2026-10-05,1.0,1.3846153846153846,True
+tanpa_koreksi,WMA,12,Oversize,XXL,2026-10-12,0.0,1.294871794871795,True
+tanpa_koreksi,WMA,12,Oversize,XXL,2026-10-19,0.0,1.0897435897435896,True
+tanpa_koreksi,WMA,12,Crop Top,S,2026-08-31,3.0,1.2179487179487178,False
+tanpa_koreksi,WMA,12,Crop Top,S,2026-09-07,2.0,1.4871794871794872,False
+tanpa_koreksi,WMA,12,Crop Top,S,2026-09-14,0.0,1.5897435897435896,False
+tanpa_koreksi,WMA,12,Crop Top,S,2026-09-21,4.0,1.3974358974358974,False
+tanpa_koreksi,WMA,12,Crop Top,S,2026-09-28,3.0,1.8333333333333335,False
+tanpa_koreksi,WMA,12,Crop Top,S,2026-10-05,0.0,2.0641025641025643,True
+tanpa_koreksi,WMA,12,Crop Top,S,2026-10-12,0.0,1.794871794871795,True
+tanpa_koreksi,WMA,12,Crop Top,S,2026-10-19,0.0,1.5512820512820513,True
+tanpa_koreksi,WMA,12,Crop Top,M,2026-08-31,5.0,2.4615384615384617,False
+tanpa_koreksi,WMA,12,Crop Top,M,2026-09-07,3.0,2.884615384615384,False
+tanpa_koreksi,WMA,12,Crop Top,M,2026-09-14,4.0,2.9615384615384617,False
+tanpa_koreksi,WMA,12,Crop Top,M,2026-09-21,3.0,3.1538461538461537,False
+tanpa_koreksi,WMA,12,Crop Top,M,2026-09-28,7.0,3.1923076923076925,False
+tanpa_koreksi,WMA,12,Crop Top,M,2026-10-05,1.0,3.8461538461538463,True
+tanpa_koreksi,WMA,12,Crop Top,M,2026-10-12,0.0,3.4871794871794872,True
+tanpa_koreksi,WMA,12,Crop Top,M,2026-10-19,1.0,2.987179487179487,True
+tanpa_koreksi,WMA,12,Crop Top,L,2026-08-31,8.0,2.7948717948717947,False
+tanpa_koreksi,WMA,12,Crop Top,L,2026-09-07,6.0,3.6538461538461537,False
+tanpa_koreksi,WMA,12,Crop Top,L,2026-09-14,7.0,4.115384615384616,False
+tanpa_koreksi,WMA,12,Crop Top,L,2026-09-21,3.0,4.666666666666666,False
+tanpa_koreksi,WMA,12,Crop Top,L,2026-09-28,1.0,4.5256410256410255,False
+tanpa_koreksi,WMA,12,Crop Top,L,2026-10-05,2.0,4.076923076923077,True
+tanpa_koreksi,WMA,12,Crop Top,L,2026-10-12,0.0,3.782051282051282,True
+tanpa_koreksi,WMA,12,Crop Top,L,2026-10-19,0.0,3.230769230769231,True
+tanpa_koreksi,WMA,12,Crop Top,XL,2026-08-31,5.0,2.333333333333333,False
+tanpa_koreksi,WMA,12,Crop Top,XL,2026-09-07,1.0,2.7564102564102564,False
+tanpa_koreksi,WMA,12,Crop Top,XL,2026-09-14,1.0,2.5,False
+tanpa_koreksi,WMA,12,Crop Top,XL,2026-09-21,1.0,2.230769230769231,False
+tanpa_koreksi,WMA,12,Crop Top,XL,2026-09-28,2.0,1.9743589743589742,False
+tanpa_koreksi,WMA,12,Crop Top,XL,2026-10-05,1.0,1.9102564102564104,True
+tanpa_koreksi,WMA,12,Crop Top,XL,2026-10-12,0.0,1.6666666666666667,True
+tanpa_koreksi,WMA,12,Crop Top,XL,2026-10-19,0.0,1.3076923076923075,True
+tanpa_koreksi,WMA,12,Crop Top,XXL,2026-08-31,1.0,0.4358974358974359,False
+tanpa_koreksi,WMA,12,Crop Top,XXL,2026-09-07,0.0,0.5128205128205128,False
+tanpa_koreksi,WMA,12,Crop Top,XXL,2026-09-14,0.0,0.4487179487179487,False
+tanpa_koreksi,WMA,12,Crop Top,XXL,2026-09-21,2.0,0.3846153846153846,False
+tanpa_koreksi,WMA,12,Crop Top,XXL,2026-09-28,0.0,0.6282051282051282,False
+tanpa_koreksi,WMA,12,Crop Top,XXL,2026-10-05,1.0,0.5384615384615384,True
+tanpa_koreksi,WMA,12,Crop Top,XXL,2026-10-12,0.0,0.6153846153846153,True
+tanpa_koreksi,WMA,12,Crop Top,XXL,2026-10-19,0.0,0.5256410256410257,True

@@ -1,0 +1,86 @@
+{
+  "dibuat": "2026-12-04T16:37:29",
+  "sumber_data": "1WSFwbh7hgyUrn44-C2Am1ytmUXDiZRKXgo4RWfn_zcM",
+  "periode_data": [
+    "2026-01-01",
+    "2026-10-27"
+  ],
+  "minggu_penuh": [
+    "2026-01-05",
+    "2026-10-19"
+  ],
+  "split_date": "2026-08-31",
+  "jumlah_minggu_latih": 34,
+  "jumlah_minggu_uji": 8,
+  "suspend": [
+    "2026-10-10",
+    "2026-10-23"
+  ],
+  "suspend_weeks": [
+    "2026-10-05",
+    "2026-10-12",
+    "2026-10-19"
+  ],
+  "kandidat_n": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "best_n": {
+    "dengan_koreksi": {
+      "SMA": 9,
+      "WMA": 12
+    },
+    "tanpa_koreksi": {
+      "SMA": 9,
+      "WMA": 12
+    }
+  },
+  "metode_terpilih": "WMA",
+  "n_terpilih": 12,
+  "bobot_wma": [
+    0.0128,
+    0.0256,
+    0.0385,
+    0.0513,
+    0.0641,
+    0.0769,
+    0.0897,
+    0.1026,
+    0.1154,
+    0.1282,
+    0.141,
+    0.1538
+  ],
+  "horizon_minggu": 4,
+  "jenis": [
+    "Regular",
+    "Boxy",
+    "Oversize",
+    "Crop Top"
+  ],
+  "size": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "harga_dasar": {
+    "Regular": 95000,
+    "Boxy": 125000,
+    "Oversize": 135000,
+    "Crop Top": 105000
+  },
+  "xxl_surcharge": 5000,
+  "baris_awal": 2815,
+  "baris_bersih": 2815
+}
